@@ -1,0 +1,467 @@
+{
+  "title": "아침 전화영어 노트",
+  "updatedAt": "2026-12-19",
+  "notes": [
+    {
+      "date": "2026-12-19",
+      "good": [
+        "교정 문장 바로 따라 말하기 성공"
+      ],
+      "patterns": [
+        {
+          "wrong": "eat the medicine",
+          "right": "take my medicine",
+          "tip": "약을 먹는다는 동사 take — take medicine / take my medicine"
+        },
+        {
+          "wrong": "in the weekend",
+          "right": "on the weekend",
+          "tip": "주말은 on the weekend (요일·주말 앞 전치사 on)"
+        },
+        {
+          "wrong": "at next Monday",
+          "right": "next Monday",
+          "tip": "next / last 뒤에는 전치사 at·on을 쓰지 않아요 — next Monday, last Sunday"
+        },
+        {
+          "wrong": "Even if I take some very little amount of caffeine...",
+          "right": "Even a little caffeine keeps me awake.",
+          "tip": "양이 적어도 ~는 Even a little + 명사 + 동사로 짧게. keep + 목적어 + awake (잠 못 들게 하다)"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I take my medicine every night.",
+          "ko": "나는 매일 밤 약을 먹어."
+        },
+        {
+          "en": "We stay there on the weekend.",
+          "ko": "우리는 주말에 거기 머물러."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "good": [
+        "plan everything in advance",
+        "hotel views: sea view · garden view · swimming pool"
+      ],
+      "patterns": [
+        {
+          "wrong": "in the office",
+          "right": "at the office",
+          "tip": "장소를 '~에 있다'로 말할 때는 at — in은 그 공간 안에 들어가 있는 느낌"
+        },
+        {
+          "wrong": "turned the computer",
+          "right": "turned on the computer",
+          "tip": "전원을 켜다는 turn on / 끄다는 turn off"
+        },
+        {
+          "wrong": "went to the Japan",
+          "right": "went to Japan",
+          "tip": "나라 이름 앞에는 the를 붙이지 않아요"
+        },
+        {
+          "wrong": "consider about the view",
+          "right": "consider the view",
+          "tip": "consider는 전치사 about 없이 바로 목적어를 받아요"
+        },
+        {
+          "wrong": "booked a flight at first",
+          "right": "book the flight first",
+          "tip": "at first는 '처음에는'이라는 부사 — 순서를 말할 때는 first (먼저)"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I book the flight first.",
+          "ko": "나는 항공권을 먼저 예약해."
+        },
+        {
+          "en": "I haven't decided whether to try it or not.",
+          "ko": "나는 그것을 해 볼지 말지 아직 결정하지 못했어."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "good": [
+        "attend Mass",
+        "I usually get ~"
+      ],
+      "patterns": [
+        {
+          "wrong": "wear the clothes",
+          "right": "get dressed",
+          "tip": "옷을 입다는 get dressed — wear는 '입고 있는 상태'"
+        },
+        {
+          "wrong": "in the bed",
+          "right": "in bed",
+          "tip": "침대에 누워 있다는 관사 없이 in bed"
+        },
+        {
+          "wrong": "Whenever I got the free moment",
+          "right": "Whenever I get a free moment",
+          "tip": "항상 그런 일은 현재 시제 get, free moment 앞에는 a"
+        },
+        {
+          "wrong": "before 3 months",
+          "right": "three months in advance",
+          "tip": "미리 예약은 in advance — '몇 달 전에'는 기간 + in advance"
+        },
+        {
+          "wrong": "reading the books",
+          "right": "reading books",
+          "tip": "일반적으로 책을 읽는다는 관사 없이 복수형 books"
+        },
+        {
+          "wrong": "watch the TV news",
+          "right": "watch TV news",
+          "tip": "TV 앞에는 관사 the를 쓰지 않아요"
+        },
+        {
+          "wrong": "sand bath (sandbag처럼 들림)",
+          "right": "sand bath",
+          "tip": "bath의 th는 혀끝을 이 사이에 넣어 소리 내요 — b와 th를 또박또박 구분"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I'll get dressed and go to church.",
+          "ko": "나는 옷을 갈아입고 교회에 갈 거야."
+        },
+        {
+          "en": "I booked them three months in advance.",
+          "ko": "나는 그것들을 3개월 전에 미리 예약했어."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "good": [
+        "I'd rather go out than stay at home.",
+        "I read nonfiction and short novels.",
+        "set in the 1950s"
+      ],
+      "patterns": [
+        {
+          "wrong": "before 2 or 3 months",
+          "right": "in advance",
+          "tip": "미리 예약한다는 in advance — I book my flight and hotel in advance."
+        },
+        {
+          "wrong": "usually to the green tea latte",
+          "right": "I usually get a green tea latte.",
+          "tip": "음료를 주문한다는 동사 get — get a green tea latte"
+        },
+        {
+          "wrong": "be back at the home",
+          "right": "get home / be back home",
+          "tip": "home 앞에는 at the를 쓰지 않아요"
+        },
+        {
+          "wrong": "save it (발음이 stay away로 들림)",
+          "right": "I save it for the weekend.",
+          "tip": "save의 v 소리를 살려 '세이브 잇'으로 — stay away와 구분"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I book my flight and hotel in advance.",
+          "ko": "나는 항공권과 호텔을 미리 예약해."
+        },
+        {
+          "en": "I save it for the weekend.",
+          "ko": "나는 그것을 주말을 위해 아껴 둬."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "good": [
+        "어려운 발음 autumn · arboretum 끝까지 따라 말하며 교정 완료"
+      ],
+      "patterns": [
+        {
+          "wrong": "today morning",
+          "right": "this morning",
+          "tip": "오늘 아침은 this morning — today morning은 쓰지 않아요"
+        },
+        {
+          "wrong": "11 o'clock in the night",
+          "right": "at eleven (at night)",
+          "tip": "시각 앞에는 at, 밤에는 at night"
+        },
+        {
+          "wrong": "went to the bed",
+          "right": "went to bed",
+          "tip": "잠자리에 들다는 관사 없이 go to bed / went to bed"
+        },
+        {
+          "wrong": "eat the kimchi",
+          "right": "eat kimchi",
+          "tip": "일반 음식 이름 앞에는 관사 the를 쓰지 않아요"
+        },
+        {
+          "wrong": "help my mom to clean",
+          "right": "help my mom clean",
+          "tip": "help + 사람 + 동사원형 — to 없이 바로 동사"
+        },
+        {
+          "wrong": "take some nap",
+          "right": "take a short nap",
+          "tip": "낮잠 한숨은 take a short nap"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I wasn't really paying attention.",
+          "ko": "나는 별로 집중하지 않고 있었어."
+        },
+        {
+          "en": "I'll take a short nap after work.",
+          "ko": "나는 퇴근 후에 짧게 낮잠을 잘 거야."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "good": [
+        "I have a day off ~ 복습 표현 바로 활용"
+      ],
+      "patterns": [
+        {
+          "wrong": "at Saturday",
+          "right": "on Saturday",
+          "tip": "요일 앞 전치사는 on"
+        },
+        {
+          "wrong": "climbing the mountain",
+          "right": "climbing mountains",
+          "tip": "일반적으로 등산한다는 관사 the 빼고 복수형 mountains"
+        },
+        {
+          "wrong": "have a dinner",
+          "right": "have dinner",
+          "tip": "끼니 이름 앞에는 관사 a를 쓰지 않아요"
+        },
+        {
+          "wrong": "the drama",
+          "right": "a drama called ~",
+          "tip": "처음 소개하는 대상은 a — a drama called ~ ( ~라는 드라마)"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I have a day off on Saturday.",
+          "ko": "나는 토요일에 쉬는 날이야."
+        },
+        {
+          "en": "I clean my desk and tidy up.",
+          "ko": "나는 책상을 닦고 정리해."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "good": [
+        "I slept well last night. (첫 마디에 바로 성공)",
+        "attend Mass"
+      ],
+      "patterns": [
+        {
+          "wrong": "in the morning (오늘 아침)",
+          "right": "this morning",
+          "tip": "오늘 아침은 this morning — I got up early this morning."
+        },
+        {
+          "wrong": "to the Korea",
+          "right": "to Korea",
+          "tip": "나라 이름 앞에는 the를 붙이지 않아요 — They're coming back tomorrow evening."
+        },
+        {
+          "wrong": "rushed to go to work",
+          "right": "I was in a hurry this morning.",
+          "tip": "서두르다는 be in a hurry"
+        },
+        {
+          "wrong": "tomorrow is the holiday / short vacation",
+          "right": "I have a day off tomorrow.",
+          "tip": "휴일·휴무는 have a day off"
+        },
+        {
+          "wrong": "have an appointment with friend / ate lunch together",
+          "right": "I'll have lunch with her.",
+          "tip": "친구와의 약속은 appointment 대신 have lunch with / have plans with"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I was in a hurry this morning.",
+          "ko": "나는 오늘 아침에 서둘렀어."
+        },
+        {
+          "en": "I have a day off tomorrow.",
+          "ko": "나는 내일 쉬는 날이야."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "good": [
+        "I had a relaxing weekend. (한 번에 깔끔하게 성공)"
+      ],
+      "patterns": [
+        {
+          "wrong": "I just sleep well at night.",
+          "right": "I slept well last night.",
+          "tip": "어젯밤 일은 과거 시제 slept + last night"
+        },
+        {
+          "wrong": "did a cardio at the philatest center",
+          "right": "I did cardio at the Pilates studio.",
+          "tip": "cardio는 셀 수 없는 명사라 a 생략, 센터는 studio"
+        },
+        {
+          "wrong": "my friends is now on the trip to Chinese",
+          "right": "My friends are on a trip to Canada.",
+          "tip": "복수 주어에는 are, 나라 이름은 Canada·China처럼 그대로, on a trip to + 나라"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I slept well last night.",
+          "ko": "나는 어젯밤에 푹 잤어."
+        },
+        {
+          "en": "I did cardio at the Pilates studio.",
+          "ko": "나는 필라테스 스튜디오에서 유산소 운동을 했어."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "good": [
+        "go to bed (the 없이)",
+        "It's about a thirty-minute drive.",
+        "real estate"
+      ],
+      "patterns": [
+        {
+          "wrong": "take a full rest",
+          "right": "have a relaxing weekend",
+          "tip": "주말을 푹 쉬었다는 have a relaxing weekend"
+        },
+        {
+          "wrong": "made an appointment with doctor",
+          "right": "had a doctor's appointment",
+          "tip": "예약이 '있었다'는 have a doctor's appointment — make는 예약을 잡는 행위"
+        },
+        {
+          "wrong": "did on cardio",
+          "right": "did cardio",
+          "tip": "운동 종목 앞에 전치사 on을 쓰지 않아요"
+        },
+        {
+          "wrong": "use the English",
+          "right": "speak English",
+          "tip": "언어를 말한다는 speak + 언어, 언어 앞 the 생략"
+        },
+        {
+          "wrong": "mother turn",
+          "right": "mother tongue",
+          "tip": "모국어는 mother tongue"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I had a relaxing weekend.",
+          "ko": "나는 주말에 푹 쉬었어."
+        },
+        {
+          "en": "I did cardio for an hour.",
+          "ko": "나는 한 시간 동안 유산소 운동을 했어."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "good": [],
+      "patterns": [
+        {
+          "wrong": "go to the bed",
+          "right": "go to bed",
+          "tip": "관사 the 제거 — 잠자리에 들 때는 go to bed"
+        },
+        {
+          "wrong": "eat a dinner",
+          "right": "have dinner",
+          "tip": "끼니는 have + 식사명, 관사 a 생략"
+        },
+        {
+          "wrong": "go back to home",
+          "right": "go back home",
+          "tip": "home 앞에는 to를 쓰지 않아요"
+        },
+        {
+          "wrong": "obtain the mess",
+          "right": "attend Mass",
+          "tip": "미사에 참석한다는 attend Mass (obtain은 얻다)"
+        },
+        {
+          "wrong": "at Sunday",
+          "right": "on Sunday",
+          "tip": "요일 앞 전치사는 on"
+        },
+        {
+          "wrong": "real estimate",
+          "right": "real estate",
+          "tip": "부동산은 real estate — eating out의 out은 '아웃', up(업)과 구분해 발음"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I go to bed at about ten.",
+          "ko": "나는 열 시쯤 자러 가."
+        },
+        {
+          "en": "It's about a twenty-minute drive.",
+          "ko": "차로 약 20분 거리야."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "good": [],
+      "patterns": [
+        {
+          "wrong": "take a brief food",
+          "right": "grab a quick bite / have a light meal",
+          "tip": "간단히 한 끼 먹는다는 grab a quick bite / have a light meal"
+        },
+        {
+          "wrong": "go into the bed",
+          "right": "go to bed",
+          "tip": "잠자리에 들 때는 to bed — 관사 없이 go to bed"
+        },
+        {
+          "wrong": "watch the TV",
+          "right": "watch TV",
+          "tip": "TV 앞에는 관사 the를 쓰지 않아요"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "I usually grab a quick bite after work.",
+          "ko": "나는 보통 퇴근 후에 간단히 한 끼 먹어."
+        },
+        {
+          "en": "I'm going to look at some apartments this weekend.",
+          "ko": "나는 이번 주말에 아파트를 좀 보러 갈 거야."
+        }
+      ]
+    }
+  ]
+}
