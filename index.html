@@ -277,15 +277,133 @@
     }
     .mode-hint[hidden] { display: none; }
 
-    /* ── 복습 진행률 ── */
-    .progress-card {
+    /* ── 월간 달력 ── */
+    .cal-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 13px 15px;
       box-shadow: var(--shadow);
-      margin-bottom: 16px;
+      padding: 13px 12px 12px;
+      margin-bottom: 14px;
     }
+    .cal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+    .cal-nav {
+      flex: none;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-size: 12px; font-weight: 800;
+      display: inline-grid; place-items: center;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+    .cal-nav:hover { background: var(--butter-bg); border-color: var(--butter-border); color: var(--butter-ink); }
+    .cal-nav:active { transform: scale(0.94); }
+    .cal-title-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .cal-title { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+    .cal-today-btn {
+      border: 1px solid var(--rose-border);
+      background: var(--rose-bg);
+      color: var(--rose-ink);
+      font-size: 11px; font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .cal-inner { max-width: 520px; margin: 0 auto; }
+    .cal-weekdays {
+      display: grid; grid-template-columns: repeat(7, 1fr);
+      gap: 3px;
+      margin-bottom: 1px;
+    }
+    .cal-wd { text-align: center; font-size: 11.5px; font-weight: 700; color: var(--ink-faint); padding: 2px 0 5px; }
+    .cal-wd.sun { color: var(--rose-ink); }
+    .cal-wd.sat { color: var(--sky-ink); }
+    .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+    .cal-day {
+      position: relative;
+      height: 52px;
+      padding: 0;
+      border: 1.5px solid transparent;
+      border-radius: 14px;
+      background: transparent;
+      color: var(--ink);
+      font-size: 14px; font-weight: 600;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px;
+      font-variant-numeric: tabular-nums;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .cal-day .cal-num {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      display: inline-grid; place-items: center;
+      line-height: 1;
+      border: 1.5px solid transparent;
+    }
+    .cal-day .cal-sub {
+      height: 11px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 2px;
+      font-size: 9.5px; font-weight: 800; line-height: 1;
+      white-space: nowrap;
+    }
+    .cal-day .sub-done { color: var(--sage-ink); }
+    .cal-day .sub-today { color: var(--rose-ink); }
+    .cal-day:not(:disabled):hover { background: var(--surface-soft); }
+    .cal-day:not(:disabled):active { transform: scale(0.94); }
+    .cal-day:focus-visible { outline: 2px solid var(--sky-ink); outline-offset: 1px; }
+    .cal-day.other { color: var(--ink-faint); opacity: 0.38; cursor: default; }
+    .cal-day.today { border-color: var(--rose-border); background: #fff9f6; }
+    .cal-day.has-note .cal-num { background: var(--butter-bg); border-color: var(--butter-border); color: var(--butter-ink); font-weight: 800; }
+    .cal-day.has-note.is-done .cal-num { background: var(--sage-bg); border-color: #9ccdb4; color: var(--sage-ink); }
+    .cal-day.selected {
+      background: var(--lav-bg);
+      border-color: var(--lav-ink);
+      box-shadow: 0 3px 12px rgba(106, 82, 138, 0.18);
+    }
+    .cal-day.selected .cal-num { border-color: var(--surface); box-shadow: 0 0 0 1px var(--lav-border) inset; }
+
+    .cal-legend {
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; flex-wrap: wrap;
+      margin: 8px 0 0;
+      font-size: 11px; color: var(--ink-muted);
+    }
+    .cal-legend .lg { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .cal-legend .lg-dot {
+      width: 15px; height: 15px; border-radius: 50%;
+      display: inline-grid; place-items: center;
+      font-style: normal; font-size: 9px; font-weight: 800;
+      border: 1.5px solid transparent;
+    }
+    .cal-legend .lg-dot.note { background: var(--butter-bg); border-color: var(--butter-border); }
+    .cal-legend .lg-dot.done { background: var(--sage-bg); border-color: #9ccdb4; color: var(--sage-ink); }
+    .cal-legend .lg-dot.today { border-color: var(--rose-border); background: #fff9f6; }
+
+    /* ── 복습 진행률(달력 카드 하단) ── */
+    .cal-progress {
+      margin-top: 10px;
+      padding: 11px 4px 0;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* ── 선택한 날짜 노트 ── */
+    .day-head { margin-top: 2px; }
+    .day-date {
+      font-size: 12.5px; font-weight: 700; color: var(--lav-ink);
+      background: var(--lav-bg);
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+    .day-empty { padding: 24px 16px; }
     .progress-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 13px; }
     .progress-top b { font-weight: 800; }
     .progress-top .pct { color: var(--sage-ink); font-weight: 800; font-size: 14px; }
@@ -295,7 +413,8 @@
     /* ── 목록 헤더 ── */
     .list-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 2px 9px; }
     .list-head h2 { margin: 0; font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; }
-    .list-head .right { display: flex; align-items: center; gap: 10px; }
+    .list-head .right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+    #listToggle.pill-btn { padding: 6px 11px; }
     #listCount { font-size: 12px; color: var(--ink-muted); }
     #toggleAll {
       border: 0; background: transparent;
@@ -529,11 +648,17 @@
       .note-meta { display: none; }
       .hero-en { font-size: 16px; }
       .rev-en { font-size: 15px; }
+      .cal-day { height: 50px; }
+      .cal-day .cal-num { width: 28px; height: 28px; font-size: 13.5px; }
+      .list-head .right { gap: 7px; }
+      #listToggle.pill-btn { padding: 6px 10px; font-size: 12px; }
     }
     @media (min-width: 640px) {
       .app { padding-top: 30px; }
       .hero-card { padding: 24px 22px 22px; }
       .hero-en { font-size: 19px; }
+      .cal-day { height: 56px; }
+      .cal-day .cal-num { width: 34px; height: 34px; }
     }
   </style>
 </head>
@@ -569,23 +694,59 @@
       <p class="mode-hint" id="modeHint" hidden>한국어 뜻만 보고 영어로 말해 본 뒤, 가려진 영어를 탭해서 확인해 보세요.</p>
     </section>
 
-    <section class="progress-card" id="progressCard" aria-label="복습 진행률">
-      <div class="progress-top">
-        <span>복습 완료 <b id="doneCount">0</b> / <span id="totalCount">0</span>일</span>
-        <span class="pct" id="donePct">0%</span>
+    <section id="calendarSection" aria-label="월간 달력과 선택한 날짜 노트" hidden>
+      <div class="cal-card">
+        <div class="cal-head">
+          <button id="calPrev" class="cal-nav" type="button" aria-label="이전 달">◀</button>
+          <div class="cal-title-wrap">
+            <h2 class="cal-title" id="calTitle" aria-live="polite">2026년 12월</h2>
+            <button id="calToday" class="cal-today-btn" type="button" hidden>오늘</button>
+          </div>
+          <button id="calNext" class="cal-nav" type="button" aria-label="다음 달">▶</button>
+        </div>
+        <div class="cal-inner">
+          <div class="cal-weekdays" aria-hidden="true">
+            <span class="cal-wd sun">일</span><span class="cal-wd">월</span><span class="cal-wd">화</span><span class="cal-wd">수</span><span class="cal-wd">목</span><span class="cal-wd">금</span><span class="cal-wd sat">토</span>
+          </div>
+          <div class="cal-grid" id="calGrid" role="group" aria-label="날짜 선택"></div>
+        </div>
+        <div class="cal-legend">
+          <span class="lg"><i class="lg-dot note"></i>노트 있는 날</span>
+          <span class="lg"><i class="lg-dot done">✓</i>복습 완료</span>
+          <span class="lg"><i class="lg-dot today"></i>오늘</span>
+        </div>
+        <div class="cal-progress" id="progressCard" aria-label="복습 진행률">
+          <div class="progress-top">
+            <span>복습 완료 <b id="doneCount">0</b> / <span id="totalCount">0</span>일</span>
+            <span class="pct" id="donePct">0%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
       </div>
-      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <section class="day-view" id="dayView" aria-label="선택한 날짜 노트">
+        <div class="list-head day-head">
+          <h2>선택한 날짜 노트</h2>
+          <span class="day-date" id="dayDate"></span>
+        </div>
+        <div id="dayNote" class="list" aria-live="polite"></div>
+        <div id="dayEmpty" class="state-box day-empty" hidden>
+          <span class="big">🗓️</span>
+          <div id="dayEmptyMsg"></div>
+        </div>
+      </section>
     </section>
 
-    <div class="list-head" id="listHead">
+    <div class="list-head" id="listHead" hidden>
       <h2 id="listTitle">전체 노트</h2>
       <div class="right">
         <span id="listCount"></span>
-        <button id="toggleAll" type="button">모두 펼치기</button>
+        <button id="toggleAll" type="button" hidden>모두 펼치기</button>
+        <button id="listToggle" class="pill-btn" type="button" aria-expanded="false" aria-controls="list">📋 전체 목록 보기</button>
       </div>
     </div>
 
-    <main id="list" class="list" aria-live="polite"></main>
+    <main id="list" class="list" aria-live="polite" hidden></main>
 
     <div id="empty" class="state-box" hidden>
       <span class="big">🔎</span>
@@ -621,7 +782,10 @@
         rate: 0.8,
         hide: false,
         reviewed: new Set(),
-        openByUser: null // null이면 기본 상태 사용
+        viewY: 0,          // 달력에 표시 중인 달(년)
+        viewM: 0,          // 달력에 표시 중인 달(월)
+        selected: '',      // 선택된 날짜(YYYY-MM-DD)
+        listOpen: false    // '전체 목록 보기' 펼침 여부
       };
 
       var $ = function (id) { return document.getElementById(id); };
@@ -629,7 +793,9 @@
         stats: $('stats'), hero: $('hero'), search: $('search'), clearSearch: $('clearSearch'),
         speedSlow: $('speedSlow'), speedNorm: $('speedNorm'), hideToggle: $('hideToggle'), modeHint: $('modeHint'),
         progressCard: $('progressCard'), doneCount: $('doneCount'), totalCount: $('totalCount'), donePct: $('donePct'), progressFill: $('progressFill'),
-        listHead: $('listHead'), listTitle: $('listTitle'), listCount: $('listCount'), toggleAll: $('toggleAll'),
+        calSection: $('calendarSection'), calTitle: $('calTitle'), calGrid: $('calGrid'), calPrev: $('calPrev'), calNext: $('calNext'), calToday: $('calToday'),
+        dayView: $('dayView'), dayDate: $('dayDate'), dayNote: $('dayNote'), dayEmpty: $('dayEmpty'), dayEmptyMsg: $('dayEmptyMsg'),
+        listHead: $('listHead'), listTitle: $('listTitle'), listCount: $('listCount'), toggleAll: $('toggleAll'), listToggle: $('listToggle'),
         list: $('list'), empty: $('empty'), emptyMsg: $('emptyMsg'), error: $('error'), retry: $('retry'),
         updated: $('updated'), toast: $('toast')
       };
@@ -684,6 +850,15 @@
       function fmtShort(ds) { var p = parseDate(ds); return p.m + '월 ' + p.d + '일'; }
       function fmtLong(ds) { var p = parseDate(ds); return p.y + '년 ' + p.m + '월 ' + p.d + '일 (' + p.wd + ')'; }
       function fmtWeekday(ds) { return parseDate(ds).wd + '요일'; }
+
+      function pad2(n) { return (n < 10 ? '0' : '') + n; }
+      function toDateStr(y, m, d) { return y + '-' + pad2(m) + '-' + pad2(d); }
+      function todayStr() { var t = new Date(); return toDateStr(t.getFullYear(), t.getMonth() + 1, t.getDate()); }
+      function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+      function noteByDate(ds) {
+        for (var i = 0; i < state.notes.length; i++) if (state.notes[i].date === ds) return state.notes[i];
+        return null;
+      }
 
       /* 검색어 강조(<mark>) 포함 텍스트 채우기 */
       function fillHighlighted(container, text, q) {
@@ -850,6 +1025,133 @@
         els.progressFill.style.width = pct + '%';
       }
 
+      /* ────────────────────────── 렌더링: 월간 달력 ────────────────────────── */
+      function renderCalendar() {
+        var y = state.viewY, m = state.viewM;
+        els.calTitle.textContent = y + '년 ' + m + '월';
+
+        var today = todayStr();
+        var tp = parseDate(today);
+        els.calToday.hidden = (tp.y === y && tp.m === m);
+
+        var firstWd = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
+        var dim = daysInMonth(y, m);
+        var prevY = m === 1 ? y - 1 : y, prevM = m === 1 ? 12 : m - 1;
+        var prevDim = daysInMonth(prevY, prevM);
+        var nextY = m === 12 ? y + 1 : y, nextM = m === 12 ? 1 : m + 1;
+        var total = Math.ceil((firstWd + dim) / 7) * 7;
+
+        els.calGrid.innerHTML = '';
+        var frag = document.createDocumentFragment();
+
+        for (var i = 0; i < total; i++) {
+          var dayNum, cy, cm, other = false;
+          if (i < firstWd) { dayNum = prevDim - firstWd + 1 + i; cy = prevY; cm = prevM; other = true; }
+          else if (i >= firstWd + dim) { dayNum = i - firstWd - dim + 1; cy = nextY; cm = nextM; other = true; }
+          else { dayNum = i - firstWd + 1; cy = y; cm = m; }
+
+          var ds = toDateStr(cy, cm, dayNum);
+          var btn = el('button', 'cal-day');
+          btn.type = 'button';
+          btn.dataset.date = ds;
+
+          if (other) {
+            btn.classList.add('other');
+            btn.disabled = true;
+            btn.tabIndex = -1;
+            btn.setAttribute('aria-hidden', 'true');
+            btn.appendChild(el('span', 'cal-num', String(dayNum)));
+            frag.appendChild(btn);
+            continue;
+          }
+
+          var has = !!noteByDate(ds);
+          var done = has && state.reviewed.has(ds);
+          var isToday = ds === today;
+          var isSel = ds === state.selected;
+          if (has) btn.classList.add('has-note');
+          if (done) btn.classList.add('is-done');
+          if (isToday) btn.classList.add('today');
+          if (isSel) btn.classList.add('selected');
+
+          btn.appendChild(el('span', 'cal-num', String(dayNum)));
+
+          var sub = el('span', 'cal-sub');
+          if (done) sub.appendChild(el('span', 'sub-done', '✓'));
+          if (isToday) sub.appendChild(el('span', 'sub-today', '오늘'));
+          btn.appendChild(sub);
+
+          var p = parseDate(ds);
+          var label = p.y + '년 ' + p.m + '월 ' + p.d + '일 ' + p.wd + '요일';
+          if (has) label += done ? ', 노트 있음, 복습 완료' : ', 노트 있음';
+          if (isToday) label += ', 오늘';
+          btn.setAttribute('aria-label', label);
+          btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+          if (isToday) btn.setAttribute('aria-current', 'date');
+
+          frag.appendChild(btn);
+        }
+        els.calGrid.appendChild(frag);
+      }
+
+      function shiftMonth(delta) {
+        var m = state.viewM + delta, y = state.viewY;
+        if (m < 1) { m = 12; y -= 1; }
+        if (m > 12) { m = 1; y += 1; }
+        state.viewY = y;
+        state.viewM = m;
+        renderCalendar();
+      }
+
+      function selectDate(ds) {
+        if (!ds) return;
+        state.selected = ds;
+        var p = parseDate(ds);
+        if (p.y !== state.viewY || p.m !== state.viewM) {
+          state.viewY = p.y;
+          state.viewM = p.m;
+        }
+        renderCalendar();
+        renderDayView();
+        applyHideMode();
+      }
+
+      /* ────────────────────────── 렌더링: 선택한 날짜 노트 ────────────────────────── */
+      function renderDayView() {
+        var ds = state.selected;
+        var note = ds ? noteByDate(ds) : null;
+        els.dayNote.innerHTML = '';
+
+        if (!ds) {
+          els.dayDate.textContent = '';
+          els.dayEmpty.hidden = true;
+          return;
+        }
+        var p = parseDate(ds);
+        els.dayDate.textContent = fmtShort(ds) + ' (' + p.wd + ')';
+
+        if (!note) {
+          els.dayEmpty.hidden = false;
+          els.dayEmptyMsg.textContent = fmtShort(ds) + ' (' + p.wd + ')에는 통화 노트가 없어요.';
+          return;
+        }
+        els.dayEmpty.hidden = true;
+        var idx = state.notes.indexOf(note);
+        els.dayNote.appendChild(buildNoteCard(note, idx, '', true));
+      }
+
+      function syncReviewUI(date) {
+        var done = state.reviewed.has(date);
+        document.querySelectorAll('details.note-card').forEach(function (card) {
+          if (card.dataset.date !== date) return;
+          card.classList.toggle('is-done', done);
+          var cb = card.querySelector('input.rev-check');
+          if (cb) cb.checked = done;
+          var label = card.querySelector('label.check');
+          if (label) label.classList.toggle('checked', done);
+        });
+      }
+
       /* ────────────────────────── 렌더링: 노트 카드 ────────────────────────── */
       function noteMatches(note, q) {
         if (!q) return true;
@@ -971,33 +1273,65 @@
 
       function renderList() {
         var q = state.query;
+        var searching = !!q;
+
+        // 검색 중에는 달력·선택 날짜 영역을 숨기고 검색 결과를 바로 보여 준다
+        els.calSection.hidden = searching;
+        els.empty.hidden = true;
+        els.listHead.hidden = false;
+
         var matches = state.notes.filter(function (n) { return noteMatches(n, q); });
 
-        els.list.innerHTML = '';
-
-        if (!matches.length) {
-          els.empty.hidden = false;
-          els.emptyMsg.textContent = '“‘' + q + '’”에 해당하는 노트가 없어요. 다른 키워드로 검색해 보세요.';
-          els.listTitle.textContent = q ? '검색 결과' : '전체 노트';
-          els.listCount.textContent = '0일';
+        // 달력 모드에서 '전체 목록 보기'를 누르기 전에는 전체 목록을 접어 둔다
+        if (!searching && !state.listOpen) {
+          els.list.innerHTML = '';
+          els.list.hidden = true;
+          els.listTitle.textContent = '전체 노트';
+          els.listCount.textContent = '총 ' + state.notes.length + '일';
           els.toggleAll.hidden = true;
+          els.listToggle.hidden = false;
+          els.listToggle.textContent = '📋 전체 목록 보기';
+          els.listToggle.setAttribute('aria-expanded', 'false');
           return;
         }
 
-        els.empty.hidden = true;
-        els.toggleAll.hidden = false;
+        els.list.hidden = false;
+        els.listToggle.hidden = searching;
+        els.list.innerHTML = '';
 
-        if (q) {
+        if (!matches.length) {
+          els.list.hidden = true;
+          els.empty.hidden = false;
+          els.emptyMsg.textContent = searching
+            ? '“‘' + q + '’”에 해당하는 노트가 없어요. 다른 키워드로 검색해 보세요.'
+            : '아직 등록된 노트가 없어요.';
+          els.listTitle.textContent = searching ? '검색 결과' : '전체 노트';
+          els.listCount.textContent = searching ? '0일' : '총 0일';
+          els.toggleAll.hidden = true;
+          if (!searching) {
+            els.listToggle.hidden = false;
+            els.listToggle.textContent = '접기';
+            els.listToggle.setAttribute('aria-expanded', 'true');
+          }
+          return;
+        }
+
+        if (searching) {
           els.listTitle.textContent = '검색 결과';
           els.listCount.textContent = matches.length + '일 일치';
+          els.toggleAll.hidden = false;
         } else {
           els.listTitle.textContent = '전체 노트';
           els.listCount.textContent = '총 ' + matches.length + '일';
+          els.toggleAll.hidden = false;
+          els.listToggle.hidden = false;
+          els.listToggle.textContent = '접기';
+          els.listToggle.setAttribute('aria-expanded', 'true');
         }
 
         matches.forEach(function (n, i) {
           // 검색 중이면 일치 카드 모두 펼침, 평소엔 최신 날짜 카드만 펼침
-          var open = q ? true : (i === 0);
+          var open = searching ? true : (i === 0);
           els.list.appendChild(buildNoteCard(n, i, q, open));
         });
 
@@ -1075,13 +1409,35 @@
           updateToggleAllLabel();
         });
 
+        // 전체 목록 보기 / 접기 토글
+        els.listToggle.addEventListener('click', function () {
+          state.listOpen = !state.listOpen;
+          renderList();
+          applyHideMode();
+        });
+
+        // 달력: 이전/다음 달, 오늘로 이동, 날짜 선택
+        els.calPrev.addEventListener('click', function () { shiftMonth(-1); });
+        els.calNext.addEventListener('click', function () { shiftMonth(1); });
+        els.calToday.addEventListener('click', function () {
+          var t = parseDate(todayStr());
+          state.viewY = t.y;
+          state.viewM = t.m;
+          renderCalendar();
+        });
+        els.calGrid.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('button.cal-day');
+          if (!btn || btn.disabled) return;
+          selectDate(btn.dataset.date);
+        });
+
         // 카드 펼침/접힘 → 전체 버튼 라벨 갱신
         els.list.addEventListener('toggle', function (e) {
           if (e.target && e.target.matches && e.target.matches('details.note-card')) updateToggleAllLabel();
         }, true);
 
-        // 발음 버튼
-        els.list.addEventListener('click', function (e) {
+        // 발음 버튼 · 가려진 영어 탭(목록·선택 날짜 노트 공통)
+        function onNoteClick(e) {
           var btn = e.target.closest && e.target.closest('.speak-btn');
           if (btn) {
             e.preventDefault();
@@ -1093,7 +1449,10 @@
           if (maskedEl) {
             maskedEl.classList.toggle('peek');
           }
-        });
+        }
+        els.list.addEventListener('click', onNoteClick);
+        els.dayNote.addEventListener('click', onNoteClick);
+
         els.hero.addEventListener('click', function (e) {
           var btn = e.target.closest && e.target.closest('.speak-btn');
           if (btn) { speak(btn.dataset.speak, btn); return; }
@@ -1101,22 +1460,21 @@
           if (maskedEl) maskedEl.classList.toggle('peek');
         });
 
-        // 복습 완료 체크
-        els.list.addEventListener('change', function (e) {
+        // 복습 완료 체크(목록·선택 날짜 노트 공통) → 달력 배지도 갱신
+        function onReviewChange(e) {
           var cb = e.target;
           if (!cb || !cb.classList || !cb.classList.contains('rev-check')) return;
           var date = cb.dataset.date;
           if (cb.checked) state.reviewed.add(date); else state.reviewed.delete(date);
           saveReviewed();
 
-          var card = cb.closest('details.note-card');
-          if (card) card.classList.toggle('is-done', cb.checked);
-          var label = cb.closest('label.check');
-          if (label) label.classList.toggle('checked', cb.checked);
-
+          syncReviewUI(date);
           renderProgress();
+          renderCalendar();
           toast(cb.checked ? '이 날 복습 완료! 🎉' : '복습 완료를 해제했어요.');
-        });
+        }
+        els.list.addEventListener('change', onReviewChange);
+        els.dayNote.addEventListener('change', onReviewChange);
 
         els.retry.addEventListener('click', function () { loadNotes(); });
 
@@ -1151,6 +1509,14 @@
           .then(function (data) {
             state.notes = normalizeData(data);
             state.updatedAt = (data && data.updatedAt) || (state.notes[0] && state.notes[0].date) || '';
+            // 기본 선택 날짜 = 가장 최근 노트 날짜, 달력도 그 달을 보여 준다
+            if (!state.selected) {
+              var latest = state.notes[0];
+              var base = parseDate(latest ? latest.date : todayStr());
+              state.selected = latest ? latest.date : '';
+              state.viewY = base.y;
+              state.viewM = base.m;
+            }
             renderAll();
           })
           .catch(function (err) {
@@ -1159,17 +1525,19 @@
             els.list.innerHTML = '';
             els.hero.innerHTML = '';
             els.hero.hidden = true;
-            els.progressCard.hidden = true;
+            els.calSection.hidden = true;
             els.listHead.hidden = true;
+            els.list.hidden = true;
+            els.empty.hidden = true;
           });
       }
 
       function renderAll() {
-        els.progressCard.hidden = false;
-        els.listHead.hidden = false;
         renderStats();
         renderHero();
         renderProgress();
+        renderCalendar();
+        renderDayView();
         renderList();
         applyHideMode();
         updateSpeedUI();
