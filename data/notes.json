@@ -1,7 +1,51 @@
 {
   "title": "아침 전화영어 노트",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "notes": [
+    {
+      "date": "2026-12-22",
+      "good": [
+        "book the flight first 복습 표현 바로 활용",
+        "교정 문장(rode 발음 포함) 끝까지 따라 말하기 성공"
+      ],
+      "patterns": [
+        {
+          "wrong": "I had a fruit and milk at breakfast.",
+          "right": "I had fruit and milk for breakfast.",
+          "tip": "fruit는 불가산명사라 a 없이 쓰고, 식사 앞 전치사는 for — for breakfast / for lunch"
+        },
+        {
+          "wrong": "hard to change it",
+          "right": "Flight tickets are hard to change.",
+          "tip": "주어에 이미 대상이 있으면 뒤의 it은 중복이라 빼고 짧게 말해요"
+        },
+        {
+          "wrong": "hard to make a time",
+          "right": "It's hard to find the time.",
+          "tip": "시간을 내기 어렵다는 make a time 대신 find the time"
+        },
+        {
+          "wrong": "usually took a juice or a soda",
+          "right": "I usually have juice or soda.",
+          "tip": "음료를 마신다는 have juice / have soda (불가산이라 a 생략)"
+        },
+        {
+          "wrong": "exercise shoes",
+          "right": "sneakers",
+          "tip": "운동화는 영어로 sneakers"
+        }
+      ],
+      "reviewSentences": [
+        {
+          "en": "Every morning, I pick out what to wear.",
+          "ko": "매일 아침 입을 옷을 골라요."
+        },
+        {
+          "en": "It's hard to find the time.",
+          "ko": "시간 내기가 쉽지 않아요."
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "good": [
