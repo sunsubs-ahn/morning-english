@@ -1,7 +1,64 @@
 {
   "title": "아침 전화영어 노트",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "notes": [
+    {
+      "date": "2026-12-23",
+      "day": "수",
+      "title": "식사·동사 구분과 자연스러운 희망 표현",
+      "good": [
+        "10분 동안 천천히 문장을 끝까지 이어가며 연습 완료",
+        "교정 문장(for breakfast, eat vs drink)을 듣고 바로 자연스럽게 따라 말하기 성공"
+      ],
+      "corrections": [
+        {
+          "original": "fruit juice in breakfast",
+          "natural": "I had fruit juice for breakfast.",
+          "tip": "식사명 앞 전치사는 in이 아니라 for를 써요."
+        },
+        {
+          "original": "I hope for better after.",
+          "natural": "I hope I feel better soon.",
+          "tip": "feel better soon 덩어리로 말하면 훨씬 짧고 자연스러워요."
+        },
+        {
+          "original": "I drank boiled eggs and milk.",
+          "natural": "I ate boiled eggs and drank milk.",
+          "tip": "씹는 음식은 eat, 마시는 음료는 drink로 동사를 나눠 써요."
+        },
+        {
+          "original": "drop off ~ at the morning",
+          "natural": "drive me there in the morning.",
+          "tip": "아침 시간대는 in the morning, 데려다주는 표현은 drive/drop me off + 장소예요."
+        }
+      ],
+      "expressions": [
+        {
+          "en": "I had fruit juice for breakfast.",
+          "ko": "아침으로 과일 주스를 마셨어요.",
+          "pron": "아이 해드 / 프루트 주스 / 포 브렉퍼스트"
+        },
+        {
+          "en": "I hope I feel better soon.",
+          "ko": "얼른 컨디션이 좋아졌으면 좋겠어요.",
+          "pron": "아이 호프 / 아이 필 베러 순"
+        },
+        {
+          "en": "I ate boiled eggs and drank milk.",
+          "ko": "삶은 달걀을 먹고 우유를 마셨어요.",
+          "pron": "아이 에이트 / 보일드 에그즈 / 앤 드랭크 밀크"
+        },
+        {
+          "en": "drop someone off",
+          "ko": "(누군가를) 차로 데려다주다",
+          "pron": "드랍 썸원 오프"
+        }
+      ],
+      "review": [
+        "I had fruit juice for breakfast.",
+        "I ate boiled eggs and drank milk."
+      ]
+    },
     {
       "date": "2026-12-22",
       "good": [
