@@ -1,7 +1,40 @@
 {
   "title": "아침 전화영어 노트",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-26",
   "notes": [
+    {
+      "date": "2026-12-26",
+      "good": [
+        "10분 27초 동안 다양한 일상 주제를 끊김 없이 길게 이어가며 연습 완료",
+        "교정 문장(all year round, haven't started it yet 등)을 매번 정확하게 따라 말하기 성공"
+      ],
+      "patterns": [
+        {
+          "wrong": "My condition is good this morning.",
+          "right": "I'm feeling good this morning.",
+          "tip": "영어에서 컨디션 좋다는 condition 대신 I'm feeling good / I feel good으로 말해요"
+        },
+        {
+          "wrong": "The most when I like to eat mango.",
+          "right": "I like mangoes the most.",
+          "tip": "가장 좋아한다는 like + 대상(복수형) + the most 어순으로 말하면 깔끔해요"
+        },
+        {
+          "wrong": "We ate ~ for a year.",
+          "right": "We eat it all year round.",
+          "tip": "일 년 내내 반복되는 일은 현재형 + all year round 덩어리를 써요"
+        },
+        {
+          "wrong": "I didn't start it even to start it.",
+          "right": "I haven't started it yet.",
+          "tip": "지금까지 아직 시작 못 했다는 뜻은 haven't + p.p. + yet으로 짧게 말해요"
+        }
+      ],
+      "reviewSentences": [
+        "We eat it all year round.",
+        "I haven't started it yet."
+      ]
+    },
     {
       "date": "2026-12-23",
       "good": [
